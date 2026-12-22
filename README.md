@@ -1,36 +1,50 @@
-## Hello 👋 I'm Jacky
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/moonlight.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sunset.png">
+  <img src="./assets/sunset.png" width="100%" alt="An orange tabby sits beside a laptop and a table tennis paddle overlooking a mountain lake.">
+</picture>
 
-[![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/donghuanjie)
-[![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:dhjdong@ucdavis.edu)
+## Hi, I’m Jacky 👋
 
-### 👦 About Me
+I’m curious about how AI agents learn and work together.
 
-- 🔭 I’m currently working on fixing bugs everywhere.
-- 🏔️ I love traveling and playing table tennis.
+Away from the keyboard, I enjoy traveling, playing table tennis, and practicing fingerstyle guitar.
 
-### 🚀 Skills
+### Languages & tools
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+<p>
+  <img src="./assets/icons/python.svg" alt="Python" title="Python" width="36" height="36">&nbsp;&nbsp;
+  <img src="./assets/icons/pytorch.svg" alt="PyTorch" title="PyTorch" width="36" height="36">&nbsp;&nbsp;
+  <img src="./assets/icons/huggingface.svg" alt="Hugging Face Transformers" title="Hugging Face Transformers" width="36" height="36">&nbsp;&nbsp;
+  <img src="./assets/icons/cplusplus.svg" alt="C++" title="C++" width="36" height="36">&nbsp;&nbsp;
+  <img src="./assets/icons/java.svg" alt="Java" title="Java" width="36" height="36">&nbsp;&nbsp;
+  <img src="./assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="36" height="36">
+</p>
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+**Agent frameworks** &nbsp; LangGraph · LangChain · OpenAI Agents SDK
 
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+<details>
+<summary>Web, databases &amp; developer tools</summary>
 
-<!--
-**donghuanjie/donghuanjie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+  <strong>Web</strong><br>
+  <img src="./assets/icons/react.svg" alt="React" title="React" width="30" height="30">&nbsp;&nbsp;
+  <img src="./assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="30" height="30">&nbsp;&nbsp;
+  <img src="./assets/icons/spring.svg" alt="Spring" title="Spring" width="30" height="30">
+</p>
+<p>
+  <strong>Databases &amp; SQL</strong><br>
+  <img src="./assets/icons/mysql.svg" alt="MySQL" title="MySQL" width="30" height="30">&nbsp;&nbsp;
+  <img src="./assets/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="30" height="30">&nbsp;&nbsp;
+  <img src="./assets/icons/neo4j.svg" alt="Neo4j" title="Neo4j" width="30" height="30">
+</p>
+<p>
+  <strong>Developer tools</strong><br>
+  <img src="./assets/icons/git.svg" alt="Git" title="Git" width="30" height="30">&nbsp;&nbsp;
+  <img src="./assets/icons/vscode.svg" alt="VS Code" title="VS Code" width="30" height="30">&nbsp;&nbsp;
+  <img src="./assets/icons/claudecode.svg" alt="Claude Code" title="Claude Code" width="30" height="30">
+</p>
 
-Here are some ideas to get you started:
+</details>
 
-- 🤔 I’m looking for help with ...
-- 📫 How to reach me: dhjdong@ucdavis.edu
-- 💬 Ask me about
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Huanjie Dong** &nbsp;·&nbsp; [dhjdong@ucdavis.edu](mailto:dhjdong@ucdavis.edu)
